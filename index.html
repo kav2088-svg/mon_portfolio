@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Amoin Véronique KOUAME</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Éléments de filigrane -->
+    <div class="watermark-container">
+        <div class="watermark watermark-1">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <rect x="10" y="20" width="80" height="50" rx="3" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.1"/>
+                <rect x="15" y="25" width="70" height="40" rx="2" fill="none" stroke="currentColor" stroke-width="1" opacity="0.08"/>
+                <rect x="35" y="72" width="30" height="3" rx="1" fill="currentColor" opacity="0.1"/>
+            </svg>
+        </div>
+        <div class="watermark watermark-2">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <rect x="20" y="15" width="60" height="40" rx="5" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.1"/>
+                <rect x="25" y="20" width="50" height="30" rx="3" fill="none" stroke="currentColor" stroke-width="1" opacity="0.08"/>
+                <rect x="30" y="58" width="40" height="2" rx="1" fill="currentColor" opacity="0.1"/>
+            </svg>
+        </div>
+        <div class="watermark watermark-3">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <rect x="15" y="25" width="70" height="45" rx="8" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.1"/>
+                <rect x="20" y="30" width="60" height="35" rx="5" fill="none" stroke="currentColor" stroke-width="1" opacity="0.08"/>
+                <circle cx="50" cy="75" r="3" fill="currentColor" opacity="0.1"/>
+            </svg>
+        </div>
+        <div class="watermark watermark-4">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <rect x="10" y="20" width="80" height="50" rx="3" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.1"/>
+                <rect x="15" y="25" width="70" height="40" rx="2" fill="none" stroke="currentColor" stroke-width="1" opacity="0.08"/>
+                <rect x="35" y="72" width="30" height="3" rx="1" fill="currentColor" opacity="0.1"/>
+            </svg>
+        </div>
+        <div class="watermark watermark-5">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <rect x="20" y="15" width="60" height="40" rx="5" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.1"/>
+                <rect x="25" y="20" width="50" height="30" rx="3" fill="none" stroke="currentColor" stroke-width="1" opacity="0.08"/>
+                <rect x="30" y="58" width="40" height="2" rx="1" fill="currentColor" opacity="0.1"/>
+            </svg>
+        </div>
+        <div class="watermark watermark-6">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <rect x="15" y="25" width="70" height="45" rx="8" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.1"/>
+                <rect x="20" y="30" width="60" height="35" rx="5" fill="none" stroke="currentColor" stroke-width="1" opacity="0.08"/>
+                <circle cx="50" cy="75" r="3" fill="currentColor" opacity="0.1"/>
+            </svg>
+        </div>
+    </div>
+
+    <header>
+        <div class="container header-content">
+            <img src="moi.jpg" alt="Véronique KOUAME" class="profile-pic">
+            <h1>Amoin Véronique KOUAME</h1>
+            <p class="bio">Développeuse passionnée alliant la créativité du Web et la puissance du Mobile pour donner vie à vos projets.</p>
+        </div>
+    </header>
+
+    <section id="competences" class="container">
+        <h2>Compétences</h2>
+        <div class="tags">
+            <span>HTML5</span><span>CSS3</span><span>Javascript</span>
+            <span>WordPress</span><span>React js</span><span>React Native (Expo)</span>
+        </div>
+    </section>
+
+    <section id="projets" class="container">
+        <h2>Mes Projets</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <img src="vero.jpg" alt="Les Perles de Véro">
+                <h3>Les Perles de Véro</h3>
+                <p class="tech-used">HTML, CSS, JS</p>
+                <p>Site e-commerce présentant des bijoux en perles avec contact WhatsApp.</p>
+                <button onclick="openModal('modal1')">Voir plus</button>
+            </div>
+
+            <div class="project-card">
+                <img src="couleurs.jpg" alt="Jeu des Couleurs">
+                <h3>Jeu des Couleurs</h3>
+                <p class="tech-used">HTML, CSS, JS</p>
+                <p>Application ludique pour apprendre les couleurs aux enfants (3-6 ans).</p>
+                <button onclick="openModal('modal2')">Voir plus</button>
+            </div>
+
+            <div class="project-card">
+                <img src="prieres.jpg" alt="Mes Prières" class="project-img-prieres">
+                <h3>Mes Prières</h3>
+                <p class="tech-used">Javascript, Expo</p>
+                <p>Application mobile de recueillement pour le cheminement spirituel.</p>
+                <button onclick="openModal('modal3')">Voir plus</button>
+            </div>
+
+            <div class="project-card project-card-center">
+                <img src="sante.jpg" alt="Santé Mentale">
+                <h3>Bien-être & Santé</h3>
+                <p class="tech-used">WordPress</p>
+                <p>Plateforme dédiée à la sensibilisation sur la santé mentale.</p>
+                <button onclick="openModal('modal4')">Voir plus</button>
+            </div>
+        </div>
+    </section>
+
+    <div id="modal1" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal1')">&times;</span>
+            <h2>Les Perles de Véro</h2>
+            <p>Mise en avant des poids Akan. Ce site permet de découvrir les collections et de commander via WhatsApp.</p>
+            <a href="https://kav2088-svg.github.io/Les-Perles-de-Vero/" target="_blank" class="btn">Visiter le site</a>
+        </div>
+    </div>
+
+    <div id="modal2" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal2')">&times;</span>
+            <h2>Jeu des Couleurs</h2>
+            <p>8 couleurs disponibles, système de score et effets sonores pour une immersion pédagogique.</p>
+            <a href="https://kav2088-svg.github.io/Jeu-des-Couleurs/" target="_blank" class="btn">Jouer en ligne</a>
+        </div>
+    </div>
+
+    <div id="modal3" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal3')">&times;</span>
+            <h2>Mes Prières</h2>
+            <p>Guide du Catéchumène : un format numérique structuré pour les prières fondamentales.</p>
+            <a href="app.apk" class="btn btn-apk">📲 Télécharger l'APK</a>
+        </div>
+    </div>
+
+    <div id="modal4" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal4')">&times;</span>
+            <h2>Santé Mentale & Bien-être</h2>
+            <p>Réalisation sous WordPress focalisée sur l'expérience utilisateur et le contenu informatif.</p>
+            <div class="gallery-info">Galerie d'images disponible sur le site WordPress.</div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; <span id="year"></span> - Amoin Véronique KOUAME - Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
